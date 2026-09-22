@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(pio --version)",
+      "Bash(git mv *)",
+      "Bash([ -d \"$LIBSRC/$lib\" ])",
+      "Bash(cp -r /c/Users/amitp/Documents/Arduino/libraries/__TRACKED_VAR__ lib/__TRACKED_VAR__)",
+      "Bash(cp /c/Amit/crowpanel-advanced-p4-c6-upgrade/boards/crowpanel-p4.json boards/)",
+      "Bash(cp /c/Amit/crowpanel-advanced-p4-c6-upgrade/fix_p4_linker.py ./)",
+      "Bash(\"C:/Users/amitp/.platformio/penv/Scripts/platformio.exe\" run *)",
+      "Bash(timeout 30 \"C:/Users/amitp/.platformio/penv/Scripts/platformio.exe\" device monitor -p COM8 -b 115200 --quiet)",
+      "Bash(pio run *)",
+      "Read(//c/Users/amitp/.platformio/penv/Scripts/**)",
+      "Bash(/c/Users/amitp/.platformio/penv/Scripts/pio.exe run *)"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# Public OTA distribution repo: only the files devices download.
+# Source code lives in the private WeightScale_Base repo.
+/*
+!/.gitignore
+!/README.md
+!/firmware/
+/firmware/*
+!/firmware/version.txt
+!/firmware/Weights.bin
+!/firmware/v11/
+/firmware/v11/*
+!/firmware/v11/version.txt
+!/firmware/v11/Weights.bin
+!/firmware/wifi/
+/firmware/wifi/*
+!/firmware/wifi/wifi_version.txt
+!/firmware/wifi/network_adapter_esp32c6.bin
